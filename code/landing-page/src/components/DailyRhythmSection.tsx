@@ -8,25 +8,25 @@ export function DailyRhythmSection() {
       time: "07:30",
       period: "MORNING",
       title: "Gentle Morning Routine",
-      desc: "ALVI glides quietly from its charging dock to the breakfast table. Dispenses prescribed morning vitamins with 250ml water and takes a contactless MLX90614 temperature check.",
+      desc: "In this concept scenario, the robot would bring a scheduled dose and water to the breakfast table. The prototype does not dispense medication or measure a person.",
     },
     {
       time: "13:00",
       period: "AFTERNOON",
       title: "3-Step Dose Verification",
-      desc: "Navigates to the kitchen. Verifies lunchtime dose in 3 steps: PIR hand detection, millisecond IR drop confirmation, and MediaPipe 1.5s hand-to-mouth vision tracking.",
+      desc: "The proposed workflow explores hand detection, a drop sensor, and an optional intake-confirmation step. These are development targets, not verified clinical functions.",
     },
     {
       time: "18:30",
       period: "EVENING",
-      title: "Zero-Lag Family Connect",
-      desc: "Summoned to the living room via smartwatch tap or autonomous schedule. Connects family members in crystal-clear 720p 30fps LiveKit WebRTC video with two-way beamforming audio.",
+      title: "Family Call Concept",
+      desc: "The caregiver app prototype explores an on-demand family call. The screen shown on this site is a sample and does not connect to a camera or person.",
     },
     {
       time: "23:00",
       period: "NIGHT",
-      title: "Continuous Fall & Ambient Guard",
-      desc: "Parks silently at its hallway night waypoint. Keeps continuous dual-trigger watch with smartwatch Z-axis accelerometer and local YOLOv8-pose vision, ready for +94 auto-dial escalation.",
+      title: "Caregiver Alert Concept",
+      desc: "The concept includes an alert flow for a caregiver to review. There is no continuous monitoring, fall detection, or automatic emergency call in this prototype.",
     },
   ];
 
@@ -40,7 +40,7 @@ export function DailyRhythmSection() {
         {/* Section Header */}
         <div className="max-w-[720px] mb-16 sm:mb-20">
           <span className="text-[11px] font-mono tracking-widest text-brand-teal uppercase block mb-3">
-            DAILY TIMELINE
+            POSSIBLE FUTURE FLOW
           </span>
           <h2
             className="font-normal text-brand-deep tracking-[-0.01em] mb-4"
@@ -49,11 +49,10 @@ export function DailyRhythmSection() {
               lineHeight: 1.1,
             }}
           >
-            Effortless days. Peaceful nights.
+            A day in the concept.
           </h2>
           <p className="text-[15px] sm:text-[16px] text-muted leading-[1.5] font-normal">
-            ALVI operates on a predictable, comforting rhythm designed around your
-            parents&apos; habits. No screens to navigate, no buttons to memorize.
+            A storyboard of how a future system might fit into a day. The robot and caregiver app are student project prototypes, not an operational care service.
           </p>
         </div>
 

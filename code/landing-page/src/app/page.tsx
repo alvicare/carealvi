@@ -6,6 +6,7 @@ import { HeroScrollSection } from "@/components/HeroScrollSection";
 import { StatementSection } from "@/components/StatementSection";
 import { PillDispenserScrollSection } from "@/components/PillDispenserScrollSection";
 import { TelepresenceSection } from "@/components/TelepresenceSection";
+import { CaregiverAppSection } from "@/components/CaregiverAppSection";
 import { SystemCarouselSection } from "@/components/SystemCarouselSection";
 import { EngineeringSection } from "@/components/EngineeringSection";
 import { TeamSection } from "@/components/TeamSection";
@@ -29,7 +30,7 @@ export default function HomePage() {
   const handleSegmentChange = (segment: "home-care" | "caregiver-app") => {
     setActiveSegment(segment);
     if (segment === "caregiver-app") {
-      const target = document.getElementById("ecosystem");
+      const target = document.getElementById("caregiver-app");
       if (target) {
         target.scrollIntoView({ behavior: "smooth" });
       }
@@ -73,6 +74,9 @@ export default function HomePage() {
       <div id="telepresence-display">
         <TelepresenceSection />
       </div>
+
+      {/* 6. Caregiver App Prototype Walkthrough */}
+      <CaregiverAppSection />
 
       {/* 5. Section 4: Architectural Engineering & Precision Breakdown */}
       <EngineeringSection />

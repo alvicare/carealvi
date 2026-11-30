@@ -12,15 +12,14 @@ export function PreorderBannerSection({ onOpenWaitlist }: PreorderBannerProps) {
     <section
       id="reserve"
       className="w-full py-20 sm:py-28 bg-surface border-t border-divider"
-      aria-label="Priority Waitlist Allocation"
+      aria-label="ALVI One Waitlist"
     >
       <div className="max-w-[1240px] mx-auto px-6 sm:px-12 md:px-16 text-center">
         <div className="max-w-[700px] mx-auto">
-          {/* Subtle Live Badge */}
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-divider mb-6 shadow-sm">
-            <span className="w-1.5 h-1.5 rounded-full bg-brand-teal animate-pulse" />
-            <span className="text-[11px] font-mono tracking-wide text-muted uppercase font-medium">
-              Batch 01 Priority Waitlist · 184 of 250 Claimed
+          <div className="mb-6 inline-flex max-w-full items-center gap-2 rounded-full border border-divider bg-white px-3 py-2 shadow-sm">
+            <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-brand-teal" />
+            <span className="text-left font-mono text-[10px] font-medium uppercase tracking-wide text-muted sm:text-[11px]">
+              Early access · expression of interest only
             </span>
           </div>
 
@@ -31,17 +30,17 @@ export function PreorderBannerSection({ onOpenWaitlist }: PreorderBannerProps) {
               lineHeight: 1.1,
             }}
           >
-            Join the ALVI One Priority Waitlist.
+            Join the ALVI One waitlist.
           </h2>
 
-          <p className="text-[15px] sm:text-[16px] text-muted leading-[1.6] font-normal mb-6">
-            Be the first to bring intelligent, dignified home care to your loved ones. Early waitlist members secure priority Batch 01 allocation, unlimited caregiver app licenses, and white-glove in-home setup in Sri Lanka.
+          <p className="mb-6 text-[15px] font-normal leading-[1.6] text-muted sm:text-[16px]">
+            Leave your email and the team will reply about the waitlist. No payment is taken and no product reservation is promised.
           </p>
 
           {/* Interactive Symbiote Venom Button CTA */}
           <div className="relative w-full flex items-center justify-center -my-4">
             <VenomButton
-              label="Join Priority Waitlist"
+              label="Join Waitlist"
               onClick={onOpenWaitlist}
               size={56}
               background="transparent"
@@ -55,8 +54,8 @@ export function PreorderBannerSection({ onOpenWaitlist }: PreorderBannerProps) {
               style={{
                 width: "100%",
                 maxWidth: "700px",
-                height: "260px",
-                minHeight: "240px",
+                height: "clamp(148px, 18vw, 210px)",
+                minHeight: "148px",
               }}
             />
           </div>

@@ -1,4 +1,5 @@
-# ALVI One — Full Architecture & System Specification (Team 43)
+# ALVI One — Student Project Concept & Prototype Summary (Team 43)
+> Design and technical targets below are project concepts. The website’s caregiver app screens are design prototypes, not an operational care service.
 
 ## 1. System Identity
 - **Product Name:** ALVI / AlviCare One (Autonomous Living & Vitality Intelligence)
@@ -22,20 +23,17 @@
   - Dual beamforming microphones with acoustic echo cancellation.
   - Bluetooth 5.3 Low Energy (BLE) GATT telemetry link to ALVI CareWatch and ALVI CarePendant.
 
-## 3. Caregiver Mobile App & Cloud Backend
-- Cross-platform Flutter / React Native mobile application for family caregivers.
-- Zero-password Robot Contact ID (`RC-xxxx`) or QR code pairing for non-technical seniors.
-- Dual-trigger fall escalation sequence:
-  1. CareWatch 3-axis accelerometer/gyroscope detects impact > 3.0g.
-  2. ALVI indoor unit navigates to senior location, performs edge vision confirmation (lying posture > 10s).
-  3. Push alert dispatched to primary caregiver phone with 60-second "I'm handling this" responder lock.
-  4. If unacknowledged within 60s, automated escalation calls Sri Lanka 1990 Suwa Seriya national emergency ambulance service with GPS coordinates.
+## 3. Caregiver App Prototype
+- The website shows selected screens from the Team 43 caregiver app design prototype.
+- Example screens cover a home overview, medication schedule, camera state, and fall alert.
+- The screens use sample interface content and are not connected to a person, robot, health record, camera, or emergency service.
+- See `/privacy` for this website’s waitlist privacy notice and `/terms` for the website and prototype terms.
 
-## 4. Legal, Social, Ethical & Professional (SLEP) Governance
-- Compliant with Sri Lanka Personal Data Protection Act (PDPA) No. 9 of 2022 and UK General Data Protection Regulation (UK GDPR).
-- **Zero Cloud Raw Video Retention:** All video streams via LiveKit WebRTC are ephemeral, encrypted peer-to-peer, and display an on-robot visible "Watching" indicator.
-- **Edge AI Processing:** All computer vision inference happens locally on the Raspberry Pi 4; zero patient images or video frames are transmitted to or stored on cloud servers.
-- **Data Subject Rights:** Full right to erasure, consent withdrawal cut-off date (7 days post-event or 20 November 2026), and tamper-evident audit logging.
+## 4. Privacy Design
+- The prototype depicts an explicit “Watching” cue and user-initiated camera access; these are design intentions, not an operational video service.
+- Local processing and data minimization are design goals for a future implementation.
+- The website does not process patient images, video, health records, or medication details.
+- The project does not claim legal certification or regulatory compliance for a future robot or caregiver service.
 
 ## 5. Team 43 Members
 1. Amodh (Kalindu) Gunawardana (w2213308 / 20251407) — Product Owner & Tech Architect

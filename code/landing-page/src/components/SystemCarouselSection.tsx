@@ -92,9 +92,7 @@ export function SystemCarouselSection() {
           One system, two parts.
         </h2>
         <p className="text-[15px] text-muted leading-[1.5] max-w-[540px] mx-auto font-normal">
-          An indoor companion robot that blends into the home. A caregiver web app
-          and smartwatch link that quietly watch over every moment. Both built to
-          work seamlessly together.
+          A home companion robot concept paired with a caregiver app prototype and wearable ideas. Explore how the parts are designed to work together.
         </p>
       </div>
 
@@ -179,10 +177,7 @@ export function SystemCarouselSection() {
               by design.
             </h3>
             <p className="text-[14px] text-muted leading-[1.6]">
-              Crafted to architectural standards. With a refined brushed-aluminium
-              form, a 5-cylinder medicine carousel, and an integrated water bottle
-              holder that complement the spaces they inhabit, rather than compete
-              with them.
+              The design study explores a refined aluminium form, a five-cylinder medicine carousel, and an integrated water bottle holder for a familiar home setting.
             </p>
           </div>
 
@@ -196,9 +191,7 @@ export function SystemCarouselSection() {
               Every dose.
             </h3>
             <p className="text-[14px] text-muted leading-[1.6]">
-              No complex routines, no missed schedules. ALVI navigates from room to
-              room via 4x solid-state ToF laser rangefinders and verifies every dose via
-              contactless MLX90614 palm thermopile sensing and IR break-beam verification.
+              The project explores a simple dose workflow, room-to-room navigation, and hand-presence sensing. These are design and engineering targets, not a working medication service.
             </p>
           </div>
 
@@ -212,9 +205,7 @@ export function SystemCarouselSection() {
               between homes.
             </h3>
             <p className="text-[14px] text-muted leading-[1.6]">
-              Continuous smartwatch heart-rate telemetry, contactless MLX90614
-              temperature checks, dual-confirmed fall detection, and instant 720p
-              WebRTC family calling keep you connected to your parents from anywhere.
+              The caregiver app prototype explores wearable readings, family calling, and fall-alert screens. It does not monitor a person or connect to a real device.
             </p>
           </div>
         </div>

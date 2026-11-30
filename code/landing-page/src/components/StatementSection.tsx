@@ -3,7 +3,7 @@
 import React, { useRef, useState, useEffect } from "react";
 
 const STATEMENT_TEXT =
-  "Care shouldn't mean compromise. No missed medication doses, no unnoticed falls, and no hospital clutter in your home. ALVI runs on quiet autonomous intelligence, the easiest and safest way to look after your parents in their own environment.";
+  "Care shouldn't mean compromise. Team 43 is exploring how a quiet home-care companion and a thoughtful caregiver app could support families. This student project is a prototype concept, not a live care service.";
 
 export function StatementSection() {
   const containerRef = useRef<HTMLDivElement>(null);

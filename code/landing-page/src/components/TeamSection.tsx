@@ -1481,7 +1481,7 @@ export function TeamSection({
           Engineered by Team 43.
         </h2>
         <p className="text-[15px] sm:text-[16px] text-muted leading-[1.6] max-w-[660px] font-normal">
-          The multidisciplinary engineering team behind ALVI (Autonomous Living &amp; Vitality Intelligence) &mdash; an autonomous home-care companion robot and caregiver mobile ecosystem.
+          The multidisciplinary Team 43 project exploring a home-care companion robot concept and caregiver app prototype.
         </p>
 
         {/* Official Team 43 Launch Video Preview Card */}

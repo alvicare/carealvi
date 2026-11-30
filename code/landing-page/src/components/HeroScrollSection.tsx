@@ -232,7 +232,7 @@ export function HeroScrollSection({ onOpenWaitlist }: HeroScrollSectionProps) {
 
             {/* Whisper-Quiet Subline */}
             <p className="text-[16px] text-muted leading-[1.45] font-normal mb-8">
-              The world&apos;s most advanced / autonomous home-care companion
+              Designed as a home-care companion robot
             </p>
 
             {/* Dark Pill CTA */}
@@ -241,7 +241,7 @@ export function HeroScrollSection({ onOpenWaitlist }: HeroScrollSectionProps) {
                 onClick={onOpenWaitlist}
                 className="h-[45px] px-[28px] rounded-[100px] bg-brand-teal hover:bg-brand-deep text-white text-[14px] font-medium tracking-tight transition-all duration-300 transform active:scale-95 shadow-[0_4px_16px_rgba(15,118,110,0.2)] focus:outline-none focus:ring-2 focus:ring-brand-teal"
               >
-                Reserve Early Access
+                Join the Waitlist
               </button>
             </div>
           </div>

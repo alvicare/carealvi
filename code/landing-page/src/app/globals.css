@@ -171,3 +171,15 @@ button, input, select, textarea {
     scroll-behavior: auto !important;
   }
 }
+
+.legal-copy h2 {
+  margin: 0 0 .55rem;
+  color: #0B4F4A;
+  font: 600 1.1rem/1.35 var(--font-space-grotesk), sans-serif;
+}
+
+.legal-copy p,
+.legal-copy li { color: #4F5F5D; font-size: .9rem; line-height: 1.75; }
+.legal-copy ul { margin: .6rem 0 0; padding-left: 1.2rem; list-style: disc; }
+.legal-copy a { color: #0F766E; text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 640px) { .legal-copy p, .legal-copy li { font-size: .875rem; } }

@@ -20,7 +20,7 @@ export function Navigation({
   const [selectedLang, setSelectedLang] = useState("EN");
 
   return (
-    <header className="fixed top-0 left-0 w-full h-[90px] z-50 flex items-center justify-between px-6 sm:px-10 md:px-14 pointer-events-none transition-all duration-300">
+    <header className="fixed left-0 top-0 z-50 flex h-[76px] w-full items-center justify-between px-4 pointer-events-none transition-all duration-300 sm:h-[90px] sm:px-10 md:px-14">
       {/* LEFT: Official AlviCare Logo + Brand Wordmark + Language Selector */}
       <div className="flex items-center gap-4 pointer-events-auto">
         <a
@@ -103,6 +103,12 @@ export function Navigation({
 
       {/* RIGHT: Watch Film + Waitlist CTA */}
       <div className="flex items-center gap-2.5 sm:gap-3.5 pointer-events-auto">
+        <button
+          onClick={() => onSegmentChange("caregiver-app")}
+          className="inline-flex h-10 items-center rounded-full border border-divider bg-white/80 px-3 text-[12px] font-medium text-primary backdrop-blur-md transition hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-teal sm:hidden"
+        >
+          App
+        </button>
         {onOpenVideo && (
           <button
             onClick={onOpenVideo}
@@ -115,7 +121,7 @@ export function Navigation({
         )}
         <button
           onClick={onOpenWaitlist}
-          className="h-[32px] px-4 rounded-[100px] bg-brand-teal hover:bg-brand-deep text-white text-[13px] font-medium tracking-tight transition-all duration-300 transform active:scale-95 shadow-[0_2px_8px_rgba(15,118,110,0.25)]"
+          className="h-10 rounded-[100px] bg-brand-teal px-3 text-[12px] font-medium tracking-tight text-white shadow-[0_2px_8px_rgba(15,118,110,0.25)] transition-all duration-300 hover:bg-brand-deep active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-teal sm:h-[32px] sm:px-4 sm:text-[13px]"
         >
           Join Waitlist
         </button>

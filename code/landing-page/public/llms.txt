@@ -1,8 +1,8 @@
 # ALVI One — Autonomous Home-Care Companion Robot & Caregiver Ecosystem
-> Official project specification by Team 43 (Informatics Institute of Technology & University of Westminster).
+> Student project concept and website overview by Team 43 (Informatics Institute of Technology & University of Westminster). Prototype claims below describe design intent, not an operational care service.
 
 ## Overview
-ALVI (Autonomous Living & Vitality Intelligence) is a cyber-physical home-care companion robot and mobile application engineered specifically for older adults living alone in Sri Lanka. It pairs an autonomous physical indoor companion unit with an intuitive smartwatch telemetry link and real-time family caregiver mobile app.
+ALVI (Autonomous Living & Vitality Intelligence) is a cyber-physical home-care companion robot and mobile application proposed to support older adults living alone in Sri Lanka. The physical unit and caregiver app are project concepts; the caregiver screens shown on the site are design prototypes and are not connected to a robot, patient, health record, or emergency service.
 
 - **Production Domain:** https://alvibot.com
 - **Official Master Video:** https://alvibot.com/videos/alvi_launch_video.mp4
@@ -12,8 +12,8 @@ ALVI (Autonomous Living & Vitality Intelligence) is a cyber-physical home-care c
 ## Core Capabilities & Hardware Architecture
 - **5-Cylinder Hermetic Carousel:** Contactless pill dispensing with slotted optocoupler indexing and MLX90614 Contactless Palm Thermopile verification (32–37.5°C hand temperature detection to ensure medication reaches a human hand).
 - **4x VL53L1X Solid-State ToF Laser Navigation:** Multi-directional obstacle avoidance, 30mm cliff-drop edge braking, and 500ms BTS7960 safety watchdog stop.
-- **Dual-Trigger Fall Escalation:** CareWatch high-G impact + ALVI robot confirmation -> immediate caregiver alert -> "I'm handling this" responder lock -> automated fallback to 1990 Suwa Seriya ambulance dispatch if unacknowledged within 60s.
-- **Zero Cloud Raw Video Privacy:** Peer-to-peer LiveKit WebRTC video calling with an on-robot visible "Watching" notice and zero permanent raw video storage. Fully compliant with Sri Lanka Personal Data Protection Act (PDPA) No. 9 of 2022 and UK GDPR.
+- **Fall-alert concept:** The caregiver prototype includes an example alert and response controls. It does not detect falls, notify caregivers, or contact emergency services.
+- **Camera privacy design:** The static prototype depicts a visible "Watching" cue and user-initiated camera access. No live camera service is offered on this website, and this project does not claim regulatory certification or compliance.
 - **Two-Tier Processing:** ESP32-S3 (FreeRTOS) for low-level motor/sensor telemetry + Raspberry Pi 4 Model B for edge vision AI and WebRTC.
 - **Affordable Sri Lankan BOM:** LKR 110,950 core hardware BOM vs. $2,000+ imported commercial alternatives.
 

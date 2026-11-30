@@ -11,7 +11,7 @@ export function EngineeringSection() {
       category: "MATERIALS & ACOUSTICS",
       desc: "Aerospace-grade 6061 aluminium finished with an antimicrobial matte powder coat. Architectural slate blue-grey fins provide structural rigidity and passive thermal dissipation without fan noise.",
       imageSrc: "/images/side_view.png",
-      tag: "CNC Milled · Under 28dB",
+      tag: "Design concept · quiet movement",
     },
     {
       numeral: "02",
@@ -61,8 +61,7 @@ export function EngineeringSection() {
             Built for everyday care.
           </h2>
           <p className="text-[15px] sm:text-[16px] text-muted leading-[1.5] font-normal">
-            Every millimeter is engineered for quiet, unobtrusive presence in the home.
-            Hospital-grade precision concealed inside pure residential design.
+            This engineering concept explores a quiet, unobtrusive form for the home. Dimensions and performance details describe the Team 43 project design, not a certified product.
           </p>
         </div>
 

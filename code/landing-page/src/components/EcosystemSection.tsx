@@ -5,28 +5,28 @@ import React from "react";
 export function EcosystemSection() {
   const cards = [
     {
-      badge: "BIOMETRIC STREAM",
+      badge: "WEARABLE CONCEPT",
       title: "CareWatch Telemetry Link",
-      desc: "Connects continuously via low-energy Bluetooth. Streams optical PPG heart rate, MLX skin temperature, and Z-axis fall vectors to ALVI with zero cloud latency.",
-      statNumber: "74",
-      statUnit: "BPM",
-      statLabel: "RESTING HEART RATE · 36.6°C TEMP",
+      desc: "The interface concept explores how a future paired wearable might display heart-rate, temperature, and movement data. No real wearable is connected.",
+      statNumber: "PPG",
+      statUnit: "DESIGN",
+      statLabel: "EXAMPLE · NO LIVE SENSORS",
     },
     {
-      badge: "CLINICAL LOGGING",
-      title: "Verified Medication Records",
-      desc: "Every dose is verified through PIR presence, IR drop beam, and MediaPipe vision. Generates tamper-proof adherence reports that your family doctor can trust.",
-      statNumber: "100%",
-      statUnit: "LOGGED",
-      statLabel: "3-STEP OPTICAL VERIFICATION",
+      badge: "MEDICATION DESIGN",
+      title: "Medication Schedule Concept",
+      desc: "This app concept groups a medication schedule with example check-in states. It does not dispense medication, verify intake, or create clinical records.",
+      statNumber: "DOSE",
+      statUnit: "SCHEDULE",
+      statLabel: "PROTOTYPE · NO CLINICAL RECORDS",
     },
     {
-      badge: "INSTANT RESPONSE",
+      badge: "ALERT CONCEPT",
       title: "CarePendant & Fall Guard",
-      desc: "Correlates smartwatch Z-axis spikes with on-device YOLOv8-pose vision or instant CarePendant SOS trigger. Automatically initiates emergency voice calls within 1.2s.",
-      statNumber: "< 1.2s",
-      statUnit: "RESPONSE",
-      statLabel: "+94 PROTOCOL · WEBRTC 720P",
+      desc: "The prototype explores a caregiver alert and SOS screen. It does not detect falls, place calls, or contact emergency services.",
+      statNumber: "SOS",
+      statUnit: "FLOW",
+      statLabel: "NOT CONNECTED TO EMERGENCY SERVICES",
     },
   ];
 
@@ -52,8 +52,7 @@ export function EcosystemSection() {
             Connected across generations.
           </h2>
           <p className="text-[15px] sm:text-[16px] text-muted leading-[1.5] font-normal">
-            Whether you are at work in Colombo, London, or traveling abroad, ALVI gives
-            you calm, continuous awareness of your parents&apos; wellbeing.
+            The project explores ways a future caregiver app could help families stay informed, while keeping people in control of when a camera is used.
           </p>
         </div>
 

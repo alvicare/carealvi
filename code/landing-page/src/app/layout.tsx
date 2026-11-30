@@ -148,7 +148,7 @@ const jsonLdData = {
           "name": "What is ALVI One?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ALVI (Autonomous Living & Vitality Intelligence) is a cyber-physical companion robot and caregiver mobile application designed to support older adults living alone, offering medication dispensing, fall detection, and emergency escalation.",
+            "text": "ALVI is Team 43’s student project concept for a home-care companion robot and caregiver app. The caregiver screens are a design prototype; the website does not connect to a robot, patient, health record, or emergency service.",
           },
         },
         {
@@ -156,7 +156,7 @@ const jsonLdData = {
           "name": "How does the pill dispensing mechanism verify human intake?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ALVI uses a 5-cylinder hermetic rotary carousel coupled with an MLX90614 Contactless Palm Thermopile sensor (detecting human skin temperature between 32–37.5°C) and IR break-beam detection to ensure medication drops directly into the elder's hand.",
+            "text": "The project concept includes a pill carousel and hand-presence sensing. The website does not dispense or verify medication; consult a clinician or pharmacist about medication.",
           },
         },
         {
@@ -164,7 +164,7 @@ const jsonLdData = {
           "name": "How does ALVI handle emergency falls in Sri Lanka?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ALVI utilizes dual-trigger verification: CareWatch accelerometer impact detection combined with on-robot vision confirmation. It instantly alerts family caregivers with a 60-second first-responder lock, automatically escalating to Sri Lanka's 1990 Suwa Seriya national ambulance service if unacknowledged.",
+            "text": "The caregiver app includes an example fall-alert design. It is a prototype only and does not detect falls, contact caregivers, or call emergency services. For emergencies in Sri Lanka, contact the appropriate local emergency service directly.",
           },
         },
         {
@@ -172,7 +172,7 @@ const jsonLdData = {
           "name": "Is patient video data stored in the cloud?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Under Sri Lanka PDPA No. 9 of 2022 and UK GDPR, all LiveKit WebRTC video calling is ephemeral and peer-to-peer with an on-robot visible 'Watching' indicator. Zero raw video is permanently stored on cloud servers.",
+            "text": "The camera screen shown on this website is a static design sample and is not connected to a camera. The prototype design depicts a visible “Watching” cue and no always-on monitoring; the project has not launched a video service. See the Privacy Policy for this website’s waitlist data.",
           },
         },
       ],
